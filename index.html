@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartFit – AI Fitness Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>SmartFit 🧠💪</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#tracker">Tracker</a></li>
+        <li><a href="#progress">Progress</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="section">
+    <h2>Your AI Fitness Partner</h2>
+    <p>SmartFit analyzes your fitness goal and creates an AI-generated plan tailored for you. Watch your virtual progress evolve!</p>
+    <button onclick="document.getElementById('tracker').scrollIntoView({behavior:'smooth'})">Start Tracking</button>
+  </section>
+
+  <section id="tracker" class="section">
+    <h2>Enter Your Details</h2>
+    <form id="fitnessForm">
+      <label for="weight">Current Weight (kg):</label>
+      <input type="number" id="weight" required>
+
+      <label for="goal">Goal:</label>
+      <select id="goal" required>
+        <option value="gain">Gain Weight</option>
+        <option value="lose">Lose Weight</option>
+        <option value="maintain">Maintain</option>
+      </select>
+
+      <button type="submit">Generate AI Plan</button>
+    </form>
+
+    <div id="plan" class="plan"></div>
+  </section>
+
+  <section id="progress" class="section">
+    <h2>Weekly AI Progress Chart</h2>
+    <canvas id="progressChart" width="400" height="200"></canvas>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Connect With Us</h2>
+    <p>Email: smartfit.ai@gmail.com</p>
+    <p>Instagram: <a href="#">@smartfit_ai</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 SmartFit | Designed by Aakash Dubba</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
